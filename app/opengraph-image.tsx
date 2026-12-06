@@ -1,5 +1,6 @@
 import { ImageResponse } from 'next/og';
 
+export const dynamic = 'force-static';
 export const runtime = 'edge';
 export const alt = 'Tamajit Modak — Systems Programmer & Builder';
 export const size = { width: 1200, height: 630 };
